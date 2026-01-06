@@ -213,7 +213,7 @@ const InteractiveSolutions = () => {
     </ScrollRevealSection>
 
     <ScrollRevealSection delay={400}>
-      <div className="w-full">
+      <div className="w-full" id="featured-flagship-program">
         <FeaturedProgramCard />
       </div>
     </ScrollRevealSection>

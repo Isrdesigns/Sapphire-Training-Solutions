@@ -6,6 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import StartupAnimation from '@/components/StartupAnimation';
 import ModernHeader from '@/components/ModernHeader';
 import AnimatedHero from '@/components/AnimatedHero';
+import FlagshipBanner from '@/components/FlagshipBanner';
 import SapphireLogoCarousel from '@/components/SapphireLogoCarousel';
 import ModernAboutSection from '@/components/ModernAboutSection';
 import InteractiveSolutions from '@/components/InteractiveSolutions';
@@ -110,6 +111,7 @@ const Index = () => {
         <div id="page-wrapper" className="min-h-screen bg-white">
 
           <div data-theme="dark"><AnimatedHero /></div>
+          <FlagshipBanner />
           <SapphireLogoCarousel />
           <ModernAboutSection />
           <InteractiveSolutions />
