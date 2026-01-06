@@ -141,8 +141,8 @@ const InteractiveSolutions = () => {
             title="Analytics Excellence Academy"
             subtitle="Transform data into strategic power."
             description="Unlock the full potential of your data. From advanced Excel mastery to Python analytics and Power BI dashboards, this program empowers your team to make data-driven decisions with confidence."
-            imageSrc="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop"
-            heroImageSrc="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2670&auto=format&fit=crop"
+            imageSrc="/programs/analytics-academy.jpg"
+            heroImageSrc="/programs/analytics-academy.jpg"
             bentoItems={[
               {
                 title: "Excel Mastery",
@@ -172,8 +172,8 @@ const InteractiveSolutions = () => {
             title="Communication Mastery"
             subtitle="Elevate executive presence and influence."
             description="Master the art of leadership communication. This comprehensive training enhances executive presence, public speaking, and emotional intelligence for high-stakes corporate environments."
-            imageSrc="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop"
-            heroImageSrc="https://images.unsplash.com/photo-1544531696-b8532563a1fa?q=80&w=2669&auto=format&fit=crop"
+            imageSrc="/programs/communication-mastery.jpg"
+            heroImageSrc="/programs/communication-mastery.jpg"
             bentoItems={[
               {
                 title: "Executive Presence",

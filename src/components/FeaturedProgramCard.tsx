@@ -395,8 +395,13 @@ const FeaturedProgramCard = () => {
     const handleEnroll = (e) => {
         e.stopPropagation();
         setIsExpanded(false);
-        const form = document.getElementById('contact-form');
-        if (form) form.scrollIntoView({ behavior: 'smooth' });
+        // After modal closes, scroll to contact form
+        setTimeout(() => {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }, 300); // Small delay to allow modal close animation
     };
 
     useEffect(() => {
@@ -508,7 +513,7 @@ const FeaturedProgramCard = () => {
 
                         {/* --- RIGHT SIDE: VISUAL GRAPHIC (Col span 5) --- */}
                         <div className="hidden lg:flex lg:col-span-5 relative items-center justify-center overflow-hidden rounded-r-[32px] bg-gradient-to-br from-indigo-500/5 to-purple-500/5">
-                            <TiltedCard imageSrc="/lovable-uploads/cb6c7757-2ba6-4d75-9379-00ed412e6065.png" />
+                            <TiltedCard imageSrc="/programs/capsule-tilted.jpg" />
                         </div>
 
                     </div>
@@ -585,8 +590,8 @@ const FeaturedProgramCard = () => {
                                             {/* HERO VISUAL IN MODAL - PROFESSIONAL CORPORATE */}
                                             <div className="w-full h-[300px] rounded-3xl overflow-hidden relative border border-white/10 group">
                                                 <img
-                                                    src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2670&auto=format&fit=crop"
-                                                    alt="Professional Team Meeting"
+                                                    src="/programs/flagship-hero.jpg"
+                                                    alt="Future-Ready Career Capsule"
                                                     className="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-700 ease-in-out"
                                                 />
                                                 <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F1C] to-transparent" />

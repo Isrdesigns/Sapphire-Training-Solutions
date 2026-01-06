@@ -91,7 +91,15 @@ const ExpandableProgramCard: React.FC<ExpandableProgramCardProps> = ({
     };
 
     const handleEnroll = () => {
-        window.location.href = '#contact'; // Or your enroll logic
+        // Close the modal first
+        setIsExpanded(false);
+        // After modal closes, scroll to contact form
+        setTimeout(() => {
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }, 300); // Small delay to allow modal close animation
     };
 
     // --- CRITICAL FIX: Scroll Lock ---
