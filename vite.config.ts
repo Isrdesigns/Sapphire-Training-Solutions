@@ -5,12 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
-  base:
-    process.env.NETLIFY === 'true' || process.env.VERCEL === '1'
-      ? '/'
-      : mode === 'production'
-        ? '/sapphire-training-spark/'
-        : '/',
+  base: '/',
   server: {
     host: "::",
     port: 8080,
